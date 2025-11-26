@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak Flashsoft</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #6a1b9a; 
+      color: white;
+    }
+
+    .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 50px;
+      flex-wrap: wrap;
+    }
+
+    .text {
+      flex: 1;
+      min-width: 300px;
+      padding-right: 50px;
+    }
+
+    .text h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .text p {
+      font-size: 18px;
+    }
+
+    .form-container {
+      background-color: white;
+      color: black;
+      padding: 30px;
+      border-radius: 10px;
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .form-container label {
+      display: block;
+      margin-top: 15px;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .form-container input, 
+    .form-container select {
+      width: 100%;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      margin-bottom: 15px;
+    }
+
+    .form-container button {
+      background-color: #28a745;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .form-container button:hover {
+      background-color: #218838;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .text {
+        padding-right: 0;
+        margin-bottom: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+ 
+    <div class="text">
+      <p>## KONTAK KAMI</p>
+      <h2>Mulai Langkah Pertamamu Menjadi Programmer Hebat!</h2>
+      <p>Bergabung bersama ratusan siswa yang sudah belajar di Flashsoft Programming School.</p>
+    </div>
+
+    
+    <div class="form-container">
+      <form>
+        <label for="name">Nama Lengkap</label>
+        <input type="text" id="name" name="name" placeholder="Masukkan nama">
+
+        <label for="program">Program yang diminati</label>
+        <select id="program" name="program">
+          <option>Private Coding</option>
+          <option>Web Development</option>
+          <option>Mobile App</option>
+        </select>
+
+        <button type="submit">Kirim ke WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
